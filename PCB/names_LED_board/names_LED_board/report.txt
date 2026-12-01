@@ -1,0 +1,58 @@
+Info: Processing symbol 'U1:LED_Footprints:MODULE_RP2040-ZERO'.
+Added U1 (footprint 'LED_Footprints:MODULE_RP2040-ZERO').
+Changed REF** reference designator to U1.
+Changed U1 value from MODULE_RP2040-ZERO to RP2040-ZERO.
+Updated U1 symbol association from  to /da41eefe-1d38-4e84-bde4-9f26c24da633.
+Updated U1 fields.
+Updated U1 sheetname to '/'.
+Updated U1 sheetfile to 'names_LED_board.kicad_sch'.
+Add net unconnected-(U1-GP15-Pad16).
+Connected U1 pin 16 to unconnected-(U1-GP15-Pad16).
+Add net unconnected-(U1-GP29-Pad20).
+Connected U1 pin 20 to unconnected-(U1-GP29-Pad20).
+Add net unconnected-(U1-GP6-Pad7).
+Connected U1 pin 7 to unconnected-(U1-GP6-Pad7).
+Add net unconnected-(U1-GP14-Pad15).
+Connected U1 pin 15 to unconnected-(U1-GP14-Pad15).
+Add net unconnected-(U1-5V-Pad23).
+Connected U1 pin 23 to unconnected-(U1-5V-Pad23).
+Add net unconnected-(U1-GP4-Pad5).
+Connected U1 pin 5 to unconnected-(U1-GP4-Pad5).
+Add net unconnected-(U1-GP12-Pad13).
+Connected U1 pin 13 to unconnected-(U1-GP12-Pad13).
+Add net unconnected-(U1-GP9-Pad10).
+Connected U1 pin 10 to unconnected-(U1-GP9-Pad10).
+Add net unconnected-(U1-GP5-Pad6).
+Connected U1 pin 6 to unconnected-(U1-GP5-Pad6).
+Add net unconnected-(U1-GP0-Pad1).
+Connected U1 pin 1 to unconnected-(U1-GP0-Pad1).
+Add net unconnected-(U1-GP1-Pad2).
+Connected U1 pin 2 to unconnected-(U1-GP1-Pad2).
+Add net unconnected-(U1-3V3-Pad21).
+Connected U1 pin 21 to unconnected-(U1-3V3-Pad21).
+Add net unconnected-(U1-GP28-Pad19).
+Connected U1 pin 19 to unconnected-(U1-GP28-Pad19).
+Add net unconnected-(U1-GP7-Pad8).
+Connected U1 pin 8 to unconnected-(U1-GP7-Pad8).
+Add net unconnected-(U1-GND-Pad22).
+Connected U1 pin 22 to unconnected-(U1-GND-Pad22).
+Add net unconnected-(U1-GP8-Pad9).
+Connected U1 pin 9 to unconnected-(U1-GP8-Pad9).
+Add net unconnected-(U1-GP27-Pad18).
+Connected U1 pin 18 to unconnected-(U1-GP27-Pad18).
+Add net unconnected-(U1-GP13-Pad14).
+Connected U1 pin 14 to unconnected-(U1-GP13-Pad14).
+Add net unconnected-(U1-GP10-Pad11).
+Connected U1 pin 11 to unconnected-(U1-GP10-Pad11).
+Add net unconnected-(U1-GP3-Pad4).
+Connected U1 pin 4 to unconnected-(U1-GP3-Pad4).
+Add net unconnected-(U1-GP11-Pad12).
+Connected U1 pin 12 to unconnected-(U1-GP11-Pad12).
+Add net unconnected-(U1-GP2-Pad3).
+Connected U1 pin 3 to unconnected-(U1-GP2-Pad3).
+Add net unconnected-(U1-GP26-Pad17).
+Connected U1 pin 17 to unconnected-(U1-GP26-Pad17).
+Updated U1 unit metadata.
+
+
+Info: Total warnings: 0, errors: 0.

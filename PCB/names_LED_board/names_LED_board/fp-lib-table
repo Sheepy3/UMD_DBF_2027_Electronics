@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LED_Footprints") (type "KiCad") (uri "C:/Users/deane/Desktop/UMD-DBF/UMD_DBF_2027_Electronics/PCB/names_LED_board/LED_Footprints.pretty") (options "") (descr ""))
+)
