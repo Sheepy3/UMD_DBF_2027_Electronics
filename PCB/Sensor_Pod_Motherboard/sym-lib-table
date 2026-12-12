@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "IRFZ44NPBF") (type "KiCad") (uri "${KIPRJMOD}/Symbols/IRFZ44NPBF.kicad_sym") (options "") (descr ""))
+	(lib (name "al8863sp-13") (type "KiCad") (uri "${KIPRJMOD}/Symbols/al8863sp-13.kicad_sym") (options "") (descr ""))
+)
