@@ -53,8 +53,8 @@
 		(options (clearance outline) (anchor rect))
 		(primitives
 			(gr_poly
-				(pts (xy -0.965 -2) (xy 0.965 -2) (xy 0.965 1.05) (xy 0.38 1.05)
-					(xy 0.38 2.25) (xy -0.38 2.25) (xy -0.38 1.05) (xy -0.965 1.05))
+				(pts (xy -0.950 -2) (xy 0.950 -2) (xy 0.950 1.05) (xy 0.38 1.05)
+					(xy 0.38 2.25) (xy -0.38 2.25) (xy -0.38 1.05) (xy -0.950 1.05))
 				(width 0)
 				(fill yes)
 			)

@@ -544,7 +544,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -683,7 +683,7 @@
         "uuid": "99f8934b-55a1-4641-a704-9629cf4cda18"
       }
     ],
-    "used_designators": "#PWR1-4,D1-3,J1",
+    "used_designators": "#PWR1-7,D1-3,H1-4,J1-2",
     "variants": []
   },
   "sheets": [
