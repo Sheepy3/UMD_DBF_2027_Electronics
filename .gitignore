@@ -44,3 +44,9 @@ fp-info-cache
 
 # PlatformIO build artifacts
 .pio/
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.uv-cache/

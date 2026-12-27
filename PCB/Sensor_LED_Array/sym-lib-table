@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "5055670231_Connector") (type "KiCad") (uri "${KIPRJMOD}/Symbols/5055670231_Connector.kicad_sym") (options "") (descr ""))
+)
