@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
-%TF.CreationDate,2026-12-26T23:36:08-05:00*%
+%TF.CreationDate,2026-12-30T15:55:43-05:00*%
 %TF.ProjectId,Sensor_LED_Array,53656e73-6f72-45f4-9c45-445f41727261,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Copper,L1,Top*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-26 23:36:08*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-30 15:55:43*
 %MOMM*%
 %LPD*%
 G01*
